@@ -1,3 +1,4 @@
+```
 src/
 ├── assets/               # Images, sounds, fonts
 │   ├── icons/
@@ -35,3 +36,4 @@ src/
 ├── App.tsx               # Main application
 ├── main.tsx              # Entry point
 └── index.css             # Global styles (can be moved to styles/)
+```
